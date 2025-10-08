@@ -1,0 +1,13 @@
+{
+  "name": "hosted-login-url",
+  "version": "1.0.0",
+  "description": "Frontegg redirect URI batch processor",
+  "main": "add-redirect-uris.js",
+  "scripts": {
+    "start": "node add-redirect-uris.js",
+    "generate-routes": "node generate-routes.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
